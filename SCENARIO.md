@@ -1,0 +1,15 @@
+# Religion in Ukraine in 2036: Between Tradition and Transformation
+
+By 2036, Ukraine is likely to remain a predominantly religious society, although the role of religion in everyday life may continue to evolve. Based on historical data from the European Values Study (EVS) and the World Values Survey (WVS) collected between 1996 and 2020, the statistical forecast suggests relative stability in religious belief and belonging, alongside a potential increase in religious practice.
+
+Approximately 84% of respondents are projected to believe in God in 2036, with an exploratory uncertainty range of 73.7–94.2%. Religious belonging is projected at 62%, with a considerably wider range of 35.5–88.4%, reflecting substantial differences between survey measurements. Meanwhile, the proportion attending religious services at least once a month could reach 38.9%, with an estimated range of 29.9–48.0%.
+
+These findings suggest that secularization may not necessarily become the dominant religious trend in Ukraine. Nevertheless, generational differences could influence the country's religious landscape. Historical survey data indicate that older generations generally participate in religious services more frequently than younger generations, although this pattern is not consistent across all cohorts and indicators. Younger people may develop more individualized approaches to spirituality, maintaining personal beliefs while questioning traditional religious institutions.
+
+The consequences of war will also be important. For some individuals, experiences of loss, suffering and uncertainty may lead to doubts about religion and the existence of God. For others, religion may become an important source of emotional support, hope, community and meaning. Religious institutions may continue to provide humanitarian assistance, psychological support and opportunities for social connection.
+
+These different responses could contribute to a more diverse religious landscape. Differences between generations and religious and non-religious communities may create tensions regarding social values, education and cultural traditions. At the same time, greater religious diversity could encourage tolerance, dialogue and acceptance of different worldviews.
+
+The forecast should not be interpreted as a definitive prediction. The available survey data end in 2020 and therefore do not capture the consequences of Russia's full-scale invasion, subsequent migration or demographic changes. Furthermore, the uncertainty ranges are exploratory rather than formal statistical prediction intervals.
+
+Overall, the most plausible scenario suggested by the selected models is not the disappearance of religion in Ukraine, but the transformation of its role in society. By 2036, religious belief may remain widespread, while the ways in which individuals express their faith, participate in religious communities and relate to religious institutions may become increasingly diverse.
